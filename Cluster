@@ -78,5 +78,9 @@ docker --version
 kind --version
 kubectl version --client --output=yaml
 
-echo
+sudo usermod -aG docker ubuntu
+echo "docker added to ubuntu"
+
+newgrp docker
+echo "docker refreshed "
 echo "🎉 Docker, Kind, and kubectl installation complete!"
